@@ -1,19 +1,24 @@
-# Student Portfolio
+# Portfolio Site
 
-A small, beginner-friendly portfolio starter for practicing Git and GitHub.
+A beginner-friendly portfolio website built with HTML and CSS. This project uses the portfolio pages created for Day 2 as a Git and GitHub Pages practice repository.
 
 ## Contents
 
-- `index.html` — a responsive single-page portfolio with About, Projects, and Contact sections.
+- `index.html` — the home page.
+- `about.html` — a short introduction.
+- `projects.html` — sample projects.
+- `services.html` — service cards.
+- `contact.html` — a contact form.
+- `style.css` — shared responsive styles.
 
 ## Preview locally
 
-Open `index.html` in a web browser.
+Open `index.html` in a web browser. The other pages are linked from the navigation menu.
 
 ## Publish with GitHub Pages
 
 1. Create a GitHub repository named `portfolio-site`.
-2. Connect this local repository to it with `git remote add origin <repository-url>`.
-3. Push the `main` branch.
+2. Connect this local repository with `git remote add origin <repository-url>`.
+3. Push the `main` branch with `git push -u origin main`.
 4. In the repository, open **Settings → Pages** and deploy from the `main` branch and `/(root)` folder.
-5. Replace the sample copy with your own content before sharing the published page.
+5. Replace sample copy and contact details with your own before sharing the published site.
