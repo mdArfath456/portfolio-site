@@ -1,18 +1,14 @@
 {
-  "name": "day11",
+  "name": "day11-server-assignment",
   "version": "1.0.0",
-  "description": "",
+  "description": "Day 11 Node.js HTTP server assignment",
   "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js"
   },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "chalk": "^4.1.2",
     "moment": "^2.31.0"
   }
 }

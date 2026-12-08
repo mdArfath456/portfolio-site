@@ -1,6 +1,6 @@
-# Day 11: Node.js HTTP Server
+# Day 11 Server Assignment
 
-A beginner-friendly HTTP server built with Node.js's built-in `http` module and Moment.js.
+A Node.js HTTP server using Moment.js to format the current date and time.
 
 ## Run locally
 
